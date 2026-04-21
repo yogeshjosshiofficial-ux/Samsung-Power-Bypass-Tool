@@ -18,7 +18,7 @@ By enabling **Power Bypass**, the charger powers your phone's motherboard *direc
 - **Granular Control:** Individual toggles for GOS, Game Tools, and Power Bypass.
 
 ## 📥 Download
-Download the latest compiled version from the [Releases section](link-to-your-releases-page).
+Download the latest compiled version from the [Releases section](https://github.com/yogeshjosshiofficial-ux/Samsung-Power-Bypass-Tool/releases/tag/v2.1).
 
 ## 🚀 How to Use
 1. Extract the downloaded ZIP file. **(Ensure the `adb` folder remains in the same directory as the `.exe`)**.
